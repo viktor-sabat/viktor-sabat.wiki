@@ -1,82 +1,130 @@
 # Documentation
 
-## A
-- [API Overview](API-Overview)
+### A
+[![...](https://img.shields.io/badge/...-lightgreen?logo=)](https://example.com/D)
 
-## B
-- [Basic Setup](Basic-Setup)
+---
 
-## C
-- [Configuration](Configuration)
-- [ChatGPT Prompt](https://your-link-to-chatgpt-prompt)
+### B
+[![...](https://img.shields.io/badge/...-lightgreen?logo=)](https://example.com/D)
 
-## D
-- [Deployment](Deployment)
+---
 
-## E
-- [Examples](Examples)
+### C
+[![ChatGPT Prompt](https://img.shields.io/badge/ChatGPT%20Prompt%20to%20generate%20a%20README%20file-lightblue)](https://github.com/viktor-sabat/viktor-sabat/wiki/ChatGPT-prompt-to-generate-a-README-file)  
+[![...](https://img.shields.io/badge/...-lightblue?logo=)](https://example.com/C)
 
-## F
-- [FAQ](FAQ)
+---
 
-## G
-- [Getting Started](Getting-Started)
+### D
+[![...](https://img.shields.io/badge/...-lightgreen?logo=)](https://example.com/D)
 
-## H
-- [How-To Guides](How-To-Guides)
+---
 
-## I
-- [Installation](Installation)
+### E
+[![...](https://img.shields.io/badge/...-lightcoral?logo=)](https://example.com/E)
 
-## J
-- [Jargon](Jargon)
+---
 
-## K
-- [Key Concepts](Key-Concepts)
+### F
+[![...](https://img.shields.io/badge/...-lightgoldenrodyellow?logo=)](https://example.com/F)
 
-## L
-- [Logs](Logs)
+---
 
-## M
-- [Monitoring](Monitoring)
+### G
+[![...](https://img.shields.io/badge/...-lightsteelblue?logo=)](https://example.com/G)
 
-## N
-- [Next Steps](Next-Steps)
+---
 
-## O
-- [Overview](Overview)
+### H
+[![...](https://img.shields.io/badge/...-lightpink?logo=)](https://example.com/H)
 
-## P
-- [Project Structure](Project-Structure)
-- [Performance](Performance)
+---
 
-## Q
-- [Quick Start](Quick-Start)
+### I
+[![...](https://img.shields.io/badge/...-lightskyblue?logo=)](https://example.com/I)
 
-## R
-- [Resources](Resources)
+---
 
-## S
-- [Setup](Setup)
-- [Support](Support)
+### J
+[![...](https://img.shields.io/badge/...-lightseagreen?logo=)](https://example.com/J)
 
-## T
-- [Troubleshooting](Troubleshooting)
+---
 
-## U
-- [User Guide](User-Guide)
+### K
+[![...](https://img.shields.io/badge/...-lightgoldenrod?logo=)](https://example.com/K)
 
-## V
-- [Versioning](Versioning)
+---
 
-## W
-- [What's New](Whats-New)
+### L
+[![...](https://img.shields.io/badge/...-lightgray?logo=)](https://example.com/L)
 
-## X
-- [XML Configuration](XML-Configuration)
+---
 
-## Y
-- [Your Contributions](Your-Contributions)
+### M
+[![...](https://img.shields.io/badge/...-limegreen?logo=)](https://example.com/M)
 
-## Z
-- [Zero Downtime Deployment](Zero-Downtime-Deployment)
+---
+
+### N
+[![...](https://img.shields.io/badge/...-mediumseagreen?logo=)](https://example.com/N)
+
+---
+
+### O
+[![...](https://img.shields.io/badge/...-mediumvioletred?logo=)](https://example.com/O)
+
+---
+
+### P
+[![...](https://img.shields.io/badge/...-darkred?logo=)](https://example.com/P)
+
+---
+
+### Q
+[![...](https://img.shields.io/badge/...-darkorange?logo=)](https://example.com/Q)
+
+---
+
+### R
+[![...](https://img.shields.io/badge/...-darkviolet?logo=)](https://example.com/R)
+
+---
+
+### S
+[![...](https://img.shields.io/badge/...-darkcyan?logo=)](https://example.com/S)
+
+---
+
+### T
+[![...](https://img.shields.io/badge/...-darkgreen?logo=)](https://example.com/T)
+
+---
+
+### U
+[![...](https://img.shields.io/badge/...-darkslateblue?logo=)](https://example.com/U)
+
+---
+
+### V
+[![...](https://img.shields.io/badge/...-darkolivegreen?logo=)](https://example.com/V)
+
+---
+
+### W
+[![...](https://img.shields.io/badge/...-darkslategray?logo=)](https://example.com/W)
+
+---
+
+### X
+[![...](https://img.shields.io/badge/...-darkred?logo=)](https://example.com/X)
+
+---
+
+### Y
+[![...](https://img.shields.io/badge/...-darkorange?logo=)](https://example.com/Y)
+
+---
+
+### Z
+[![...](https://img.shields.io/badge/...-darkviolet?logo=)](https://example.com/Z)
