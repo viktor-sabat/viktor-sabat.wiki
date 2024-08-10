@@ -1,5 +1,9 @@
 # Documentation
 
+[![Home](https://img.shields.io/badge/Home-blue)](https://github.com/viktor-sabat/viktor-sabat/wiki/Home)
+
+---
+
 ### A
 [![...](https://img.shields.io/badge/...-lightgreen?logo=)](https://example.com/D)
 
