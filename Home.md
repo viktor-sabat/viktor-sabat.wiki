@@ -1,61 +1,154 @@
-Welcome to the viktors wiki!
+### A
 
-<table border="1" cellpadding="5" cellspacing="0">
-  <thead>
-    <tr>
-      <th>Letter</th>
-      <th>Link</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <!-- Letter A -->
-    <tr>
-      <td rowspan="3">A</td>
-      <td><a href="https://github.com/viktor-sabat/aquadiary/wiki/API"><img src="https://img.shields.io/badge/API-blue" alt="API Badge"></a></td>
-      <td>Detailed documentation of all available API endpoints.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/viktor-sabat/aquadiary/wiki/Additions"><img src="https://img.shields.io/badge/Additions-green" alt="Additions Badge"></a></td>
-      <td>Information about recent additions to the project.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/viktor-sabat/aquadiary/wiki/Architecture"><img src="https://img.shields.io/badge/Architecture-purple" alt="Architecture Badge"></a></td>
-      <td>Overview of the project's architecture.</td>
-    </tr>
+[![.....](https://img.shields.io/badge/.....-red)](#)
 
-    <!-- Letter B -->
-    <tr>
-      <td rowspan="2">B</td>
-      <td><a href="https://github.com/viktor-sabat/aquadiary/wiki/Basic-Setup"><img src="https://img.shields.io/badge/Basic%20Setup-orange" alt="Basic Setup Badge"></a></td>
-      <td>Instructions for setting up the basic environment.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/viktor-sabat/aquadiary/wiki/Best-Practices"><img src="https://img.shields.io/badge/Best%20Practices-yellow" alt="Best Practices Badge"></a></td>
-      <td>Recommended best practices for using the project.</td>
-    </tr>
+---
 
-    <!-- Letter C -->
-    <tr>
-      <td rowspan="1">C</td>
-      <td><a href="https://github.com/viktor-sabat/aquadiary/wiki/Contributing"><img src="https://img.shields.io/badge/Contributing-green" alt="Contributing Badge"></a></td>
-      <td>Guidelines for contributing to the project.</td>
-    </tr>
+### B
 
-    <!-- Letter D -->
-    <tr>
-      <td rowspan="1">D</td>
-      <td><a href="https://github.com/viktor-sabat/aquadiary/wiki/Development"><img src="https://img.shields.io/badge/Development-red" alt="Development Badge"></a></td>
-      <td>Guide to development practices and tools.</td>
-    </tr>
+[![.....](https://img.shields.io/badge/.....-orange)](#)
 
-    <!-- Continue for other letters as needed -->
+---
 
-    <!-- Letter Z -->
-    <tr>
-      <td rowspan="1">Z</td>
-      <td><a href="https://github.com/viktor-sabat/aquadiary/wiki/Zen-Mode"><img src="https://img.shields.io/badge/Zen%20Mode-grey" alt="Zen Mode Badge"></a></td>
-      <td>Information about Zen Mode features.</td>
-    </tr>
-  </tbody>
-</table>
+### C
+
+[![ChatGPT Prompt](https://img.shields.io/badge/ChatGPT%20Prompt%20to%20generate%20a%20README%20file-lightblue)](#)   
+[![.....](https://img.shields.io/badge/.....-lightblue)](#)
+
+---
+
+### D
+
+[![.....](https://img.shields.io/badge/.....-lightgreen)](#)
+
+---
+
+### E
+
+[![.....](https://img.shields.io/badge/.....-lightcoral)](#)
+
+---
+
+### F
+
+[![.....](https://img.shields.io/badge/.....-lightgoldenrodyellow)](#)
+
+---
+
+### G
+
+[![.....](https://img.shields.io/badge/.....-lightsteelblue)](#)
+
+---
+
+### H
+
+[![.....](https://img.shields.io/badge/.....-lightpink)](#)
+
+---
+
+### I
+
+[![.....](https://img.shields.io/badge/.....-lightskyblue)](#)
+
+---
+
+### J
+
+[![.....](https://img.shields.io/badge/.....-lightseagreen)](#)
+
+---
+
+### K
+
+[![.....](https://img.shields.io/badge/.....-lightgoldenrod)](#)
+
+---
+
+### L
+
+[![.....](https://img.shields.io/badge/.....-lightgray)](#)
+
+---
+
+### M
+
+[![.....](https://img.shields.io/badge/.....-limegreen)](#)
+
+---
+
+### N
+
+[![.....](https://img.shields.io/badge/.....-mediumseagreen)](#)
+
+---
+
+### O
+
+[![.....](https://img.shields.io/badge/.....-mediumvioletred)](#)
+
+---
+
+### P
+
+[![.....](https://img.shields.io/badge/.....-darkred)](#)
+
+---
+
+### Q
+
+[![.....](https://img.shields.io/badge/.....-darkorange)](#)
+
+---
+
+### R
+
+[![.....](https://img.shields.io/badge/.....-darkviolet)](#)
+
+---
+
+### S
+
+[![.....](https://img.shields.io/badge/.....-darkcyan)](#)
+
+---
+
+### T
+
+[![.....](https://img.shields.io/badge/.....-darkgreen)](#)
+
+---
+
+### U
+
+[![.....](https://img.shields.io/badge/.....-darkslateblue)](#)
+
+---
+
+### V
+
+[![.....](https://img.shields.io/badge/.....-darkolivegreen)](#)
+
+---
+
+### W
+
+[![.....](https://img.shields.io/badge/.....-darkslategray)](#)
+
+---
+
+### X
+
+[![.....](https://img.shields.io/badge/.....-darkred)](#)
+
+---
+
+### Y
+
+[![.....](https://img.shields.io/badge/.....-darkorange)](#)
+
+---
+
+### Z
+
+[![.....](https://img.shields.io/badge/.....-darkviolet)](#)
