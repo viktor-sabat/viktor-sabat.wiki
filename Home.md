@@ -12,7 +12,7 @@
 
 ### C
 
-[![ChatGPT Prompt](https://img.shields.io/badge/ChatGPT%20Prompt%20to%20generate%20a%20README%20file-lightblue)](#)   
+[![ChatGPT Prompt](https://img.shields.io/badge/ChatGPT%20Prompt%20to%20generate%20a%20README%20file-lightblue)](https://github.com/viktor-sabat/viktor-sabat/wiki/ChatGPT-prompt-to-generate-a-README-file)   
 [![.....](https://img.shields.io/badge/.....-lightblue)](#)
 
 ---
